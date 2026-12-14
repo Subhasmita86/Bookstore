@@ -1,0 +1,8 @@
+[
+  {"id":1,"category":"Orders","question":"Is this a real bookstore checkout?","answer":"No. This project is a frontend demo. It does not collect real payment details or create a physical order."},
+  {"id":2,"category":"Orders","question":"How do I view a demo order?","answer":"A completed checkout is stored in this browser only. Use the order confirmation and track-order links from the demo."},
+  {"id":3,"category":"Delivery","question":"When is shipping free?","answer":"The sample storefront illustrates free shipping on orders of ₹499 or more."},
+  {"id":4,"category":"Delivery","question":"Can I use a real card?","answer":"No. Do not enter real payment details; the payment interface is illustrative and no transaction is processed."},
+  {"id":5,"category":"Catalog","question":"Why are some book details missing?","answer":"Details that could not be verified from the original project are intentionally left unconfirmed rather than guessed."},
+  {"id":6,"category":"Catalog","question":"How do I suggest a book?","answer":"Use the contact page to send a suggestion. The current demo does not send the form to a server."}
+]

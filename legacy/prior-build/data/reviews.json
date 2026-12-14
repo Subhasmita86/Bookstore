@@ -1,0 +1,22 @@
+[
+  {"id":1,"book_id":1,"user_name":"Ananya","rating":5,"title":"Small changes feel possible","body":"I liked the emphasis on building a routine instead of waiting for motivation. I have been returning to a few ideas as I adjust my schedule.","created_at":"2026-03-12"},
+  {"id":2,"book_id":1,"user_name":"Ravi","rating":4,"title":"Useful and clear","body":"An accessible read with practical prompts. Some points are familiar, but the structure made them easier to apply.","created_at":"2026-02-20"},
+  {"id":3,"book_id":3,"user_name":"Meera","rating":4,"title":"A conversation starter","body":"The contrasting viewpoints made me reflect on what I was taught about saving, spending, and work.","created_at":"2026-01-18"},
+  {"id":4,"book_id":6,"user_name":"Kabir","rating":5,"title":"A helpful reset","body":"A thoughtful reminder that uninterrupted attention takes planning. I found the ideas easy to discuss with my team.","created_at":"2026-04-04"},
+  {"id":5,"book_id":7,"user_name":"Tara","rating":5,"title":"Still wonderfully eerie","body":"The letters and journal entries make the suspense feel personal. A rewarding classic if you enjoy Gothic atmosphere.","created_at":"2026-03-25"},
+  {"id":6,"book_id":8,"user_name":"Nikhil","rating":4,"title":"Slow, tense, and memorable","body":"I enjoyed how the setting shapes the mood. The tension builds patiently rather than relying on constant action.","created_at":"2026-03-04"},
+  {"id":7,"book_id":10,"user_name":"Pooja","rating":4,"title":"A heavy story","body":"The atmosphere stayed with me after I finished. Check the content notes before reading if grief is difficult for you.","created_at":"2026-02-11"},
+  {"id":8,"book_id":12,"user_name":"Ishaan","rating":4,"title":"A tense survival premise","body":"The central constraint creates strong suspense, and the family relationship gives the journey emotional weight.","created_at":"2026-04-19"},
+  {"id":9,"book_id":13,"user_name":"Rhea","rating":5,"title":"A clever mystery","body":"The investigative format kept me turning pages and wondering how the clues fit together.","created_at":"2026-01-27"},
+  {"id":10,"book_id":14,"user_name":"Dev","rating":4,"title":"Unusual by design","body":"This is a book that invites close attention. Its changing form may not suit every reader, but I found it intriguing.","created_at":"2026-03-17"},
+  {"id":11,"book_id":20,"user_name":"Sana","rating":5,"title":"Rich atmosphere","body":"The setting and family dynamics drew me in. I recommend it to readers who like Gothic stories with a fresh perspective.","created_at":"2026-04-02"},
+  {"id":12,"book_id":22,"user_name":"Arjun","rating":4,"title":"A classic tragedy","body":"The language takes a little adjustment, but the conflict and emotion remain surprisingly immediate.","created_at":"2026-02-05"},
+  {"id":13,"book_id":25,"user_name":"Diya","rating":4,"title":"An affecting story","body":"A readable novel that handles complicated relationships and difficult choices with care.","created_at":"2026-01-30"},
+  {"id":14,"book_id":26,"user_name":"Maya","rating":5,"title":"Warm and moving","body":"I appreciated the humour and tenderness between the two central characters. Keep tissues nearby.","created_at":"2026-02-26"},
+  {"id":15,"book_id":27,"user_name":"Neil","rating":4,"title":"Kept me guessing","body":"A brisk psychological mystery with a strong hook. I enjoyed comparing my theories as the story unfolded.","created_at":"2026-04-11"},
+  {"id":16,"book_id":28,"user_name":"Aditi","rating":4,"title":"A fast weekend read","body":"The shifting power dynamics made this an entertaining page-turner. I finished it quickly.","created_at":"2026-03-30"},
+  {"id":17,"book_id":33,"user_name":"Leah","rating":5,"title":"Laugh-out-loud honest","body":"The illustrations and candid storytelling make ordinary messiness feel funny and recognisable.","created_at":"2026-03-02"},
+  {"id":18,"book_id":36,"user_name":"Ira","rating":5,"title":"Still sharp and delightful","body":"The dialogue and social observations make this a very satisfying reread.","created_at":"2026-01-10"},
+  {"id":19,"book_id":40,"user_name":"Rohan","rating":4,"title":"World-building to savour","body":"The scale is impressive and the ecological ideas were especially interesting to me.","created_at":"2026-02-22"},
+  {"id":20,"book_id":45,"user_name":"Nina","rating":4,"title":"A hopeful what-if","body":"A gentle prompt to think about regret and possibility. I enjoyed its reflective tone.","created_at":"2026-04-14"}
+]
