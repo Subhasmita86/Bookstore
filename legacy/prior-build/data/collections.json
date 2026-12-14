@@ -1,0 +1,10 @@
+[
+  {"id":1,"slug":"books-to-read-in-the-rain","title":"Books to read in the rain","description":"Atmospheric stories for a slow afternoon indoors.","book_ids":[7,20,45,14]},
+  {"id":2,"slug":"start-your-self-improvement-journey","title":"Start your self-improvement journey","description":"Approachable starting points for habits, focus, and purpose.","book_ids":[1,4,5,6]},
+  {"id":3,"slug":"scariest-reads-for-halloween","title":"Scariest reads for Halloween","description":"A selection of unsettling houses, strange towns, and things in the dark.","book_ids":[8,11,14,20]},
+  {"id":4,"slug":"under-300","title":"Books under ₹300","description":"Thoughtful books for a smaller budget.","book_ids":[2,5,58]},
+  {"id":5,"slug":"books-that-became-movies","title":"Books that became movies","description":"Read the source stories and compare the worlds they inspired.","book_ids":[7,8,21,25]},
+  {"id":6,"slug":"indian-voices","title":"Indian voices","description":"A growing collection highlighting writing and perspectives from India.","book_ids":[64,65,66,67,68]},
+  {"id":7,"slug":"mysteries-to-get-lost-in","title":"Mysteries to get lost in","description":"Investigations, secrets, and puzzles to follow one clue at a time.","book_ids":[27,28,53,54]},
+  {"id":8,"slug":"classics-for-new-readers","title":"Classics for new readers","description":"Familiar entry points into books that have travelled across generations.","book_ids":[7,22,36,58]}
+]

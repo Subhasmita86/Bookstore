@@ -1,0 +1,23 @@
+[
+  {"id":1,"slug":"redemption","name":"Redemption","kind":"theme","description":"Stories about facing the past and choosing what repair or responsibility might look like."},
+  {"id":2,"slug":"grief-and-healing","name":"Grief & healing","kind":"theme","description":"Books that make room for loss, memory, and the uneven process of moving forward."},
+  {"id":3,"slug":"found-family","name":"Found family","kind":"theme","description":"Stories about building care and belonging beyond the families people are born into."},
+  {"id":4,"slug":"survival","name":"Survival","kind":"theme","description":"Characters meet difficult conditions with resourcefulness, persistence, or help from others."},
+  {"id":5,"slug":"power-and-corruption","name":"Power & corruption","kind":"theme","description":"Books that examine who holds power, how it is used, and what it costs."},
+  {"id":6,"slug":"identity","name":"Identity","kind":"theme","description":"Stories about self-understanding, social roles, and the identities people claim or inherit."},
+  {"id":7,"slug":"coming-of-age","name":"Coming of age","kind":"theme","description":"Books about the discoveries, uncertainties, and responsibilities of growing up."},
+  {"id":8,"slug":"love-and-heartbreak","name":"Love & heartbreak","kind":"theme","description":"Stories of intimacy, attachment, separation, and the work of beginning again."},
+  {"id":9,"slug":"fear-and-the-supernatural","name":"Fear & the supernatural","kind":"theme","description":"The uncanny and unexplained disturb ordinary life and reveal what characters fear."},
+  {"id":10,"slug":"justice","name":"Justice","kind":"theme","description":"Books that ask how people define fairness and respond to harm."},
+  {"id":11,"slug":"productivity-and-mindset","name":"Productivity & mindset","kind":"theme","description":"Practical perspectives on attention, routines, learning, and meaningful work."},
+  {"id":12,"slug":"money-and-investing","name":"Money & investing","kind":"theme","description":"Introductions to money habits, long-term decisions, and financial systems."},
+  {"id":13,"slug":"gothic-horror","name":"Gothic horror","kind":"niche","description":"Atmospheric fiction where old houses, buried histories, and unease shape the story."},
+  {"id":14,"slug":"psychological-thriller","name":"Psychological thriller","kind":"niche","description":"Suspense shaped by uncertainty, perception, hidden motives, and difficult truths."},
+  {"id":15,"slug":"cosy-mystery","name":"Cosy mystery","kind":"niche","description":"Puzzle-led mysteries that balance investigation with community and character."},
+  {"id":16,"slug":"slow-burn-romance","name":"Slow-burn romance","kind":"niche","description":"Romance that lets trust and connection develop gradually over time."},
+  {"id":17,"slug":"folk-horror","name":"Folk horror","kind":"niche","description":"Unease grows from local customs, landscape, and traditions with a darker edge."},
+  {"id":18,"slug":"dystopian","name":"Dystopian","kind":"niche","description":"Speculative societies reveal the consequences of systems that restrict freedom."},
+  {"id":19,"slug":"indian-mythology-retellings","name":"Indian mythology retellings","kind":"niche","description":"Modern creative reimaginings of stories and figures from Indian mythic traditions."},
+  {"id":20,"slug":"stoicism","name":"Stoicism","kind":"niche","description":"Books that introduce a philosophical tradition concerned with judgement and conduct."},
+  {"id":21,"slug":"minimalism","name":"Minimalism","kind":"niche","description":"Ideas for making deliberate choices about possessions, attention, and commitments."}
+]
