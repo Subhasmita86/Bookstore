@@ -1,0 +1,10 @@
+{
+  "name": "Book Heaven",
+  "description": "A calm, reader-first bookstore for stories, ideas, and curious minds.",
+  "currency": "INR",
+  "free_shipping_threshold": 499,
+  "contact_email": "hello@bookheaven.example",
+  "phone": null,
+  "address": null,
+  "social_links": []
+}

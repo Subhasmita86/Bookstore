@@ -1,0 +1,53 @@
+.listing-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.listing-toolbar select {
+  min-height: 42px;
+  padding: 0.5rem 2rem 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.listing-toolbar input,
+.listing-toolbar select {
+  max-width: 13rem;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin-top: var(--space-8);
+}
+
+.pagination span {
+  font-weight: 600;
+}
+
+.page-title {
+  margin-bottom: var(--space-2);
+}
+
+.book-detail {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.8fr) 1.2fr;
+  gap: var(--space-8);
+}
+
+.cart-line .hero__actions {
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .book-detail {
+    grid-template-columns: 1fr;
+  }
+}

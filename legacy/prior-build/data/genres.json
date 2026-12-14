@@ -1,0 +1,23 @@
+[
+  {"id":1,"slug":"self-help","name":"Self-Help & Psychology","kind":"genre","parent_id":null,"description":"Thoughtful books about habits, attention, wellbeing, and the ways people make sense of their lives.","icon":"book","color":"#b58a54"},
+  {"id":2,"slug":"business","name":"Business & Finance","kind":"real_world","parent_id":null,"description":"Books about money, investing, entrepreneurship, and how organisations work.","icon":"book","color":"#526c83"},
+  {"id":3,"slug":"horror","name":"Horror","kind":"genre","parent_id":null,"description":"Stories that use dread, the uncanny, and the unknown to unsettle and surprise.","icon":"book","color":"#624b55"},
+  {"id":4,"slug":"romance","name":"Romance","kind":"genre","parent_id":null,"description":"Stories centred on connection, intimacy, and the choices people make in relationships.","icon":"book","color":"#a96c76"},
+  {"id":5,"slug":"suspense","name":"Mystery & Suspense","kind":"genre","parent_id":null,"description":"Puzzles, concealed motives, and tense investigations invite readers to keep asking questions.","icon":"book","color":"#64748b"},
+  {"id":6,"slug":"comedy","name":"Comedy & Humour","kind":"genre","parent_id":null,"description":"Witty writing and comic situations that find perspective in ordinary complications.","icon":"book","color":"#b3894f"},
+  {"id":7,"slug":"classics","name":"Classics","kind":"genre","parent_id":null,"description":"Enduring works whose characters and ideas continue to speak across generations.","icon":"book","color":"#77806c"},
+  {"id":8,"slug":"fantasy","name":"Fantasy","kind":"genre","parent_id":null,"description":"Imagined worlds, magical forces, and journeys beyond the limits of the familiar.","icon":"book","color":"#786987"},
+  {"id":9,"slug":"science-fiction","name":"Science Fiction","kind":"genre","parent_id":null,"description":"Speculative stories that explore technology, society, and possible futures.","icon":"book","color":"#5c7e91"},
+  {"id":10,"slug":"literary-fiction","name":"Literary Fiction","kind":"genre","parent_id":null,"description":"Character-led stories attentive to language, memory, relationships, and change.","icon":"book","color":"#8c7762"},
+  {"id":11,"slug":"biography-memoir","name":"Biography & Memoir","kind":"real_world","parent_id":null,"description":"First-person accounts and life stories shaped by memory, work, and circumstance.","icon":"book","color":"#708276"},
+  {"id":12,"slug":"history","name":"History & Society","kind":"real_world","parent_id":null,"description":"Books that interpret people, events, and the forces that shape societies.","icon":"book","color":"#8a6e53"},
+  {"id":13,"slug":"historical-fiction","name":"Historical Fiction","kind":"genre","parent_id":null,"description":"Stories set in the past that imagine how people lived through changing times.","icon":"book","color":"#967857"},
+  {"id":14,"slug":"indian-authors-mythology","name":"Indian Authors & Mythology","kind":"genre","parent_id":null,"description":"Writing from Indian authors, including imaginative engagements with myth and history.","icon":"book","color":"#b78052"},
+  {"id":15,"slug":"young-adult","name":"Young Adult","kind":"genre","parent_id":null,"description":"Stories centred on young people navigating identity, friendship, and change.","icon":"book","color":"#68808c"},
+  {"id":16,"slug":"true-crime","name":"True Crime","kind":"real_world","parent_id":null,"description":"Careful accounts of real investigations, evidence, and their wider consequences.","icon":"book","color":"#806763"},
+  {"id":17,"slug":"science-technology","name":"Science & Technology","kind":"real_world","parent_id":null,"description":"Accessible explorations of scientific ideas and technologies shaping daily life.","icon":"book","color":"#5c7e91"},
+  {"id":18,"slug":"politics-society","name":"Politics & Society","kind":"real_world","parent_id":null,"description":"Books about institutions, communities, public life, and social change.","icon":"book","color":"#64748b"},
+  {"id":19,"slug":"health-wellness","name":"Health & Wellness","kind":"real_world","parent_id":null,"description":"Evidence-aware perspectives on health, wellbeing, and the routines that support them.","icon":"book","color":"#708276"},
+  {"id":20,"slug":"philosophy-spirituality","name":"Philosophy & Spirituality","kind":"real_world","parent_id":null,"description":"Questions about meaning, values, belief, and how to live thoughtfully.","icon":"book","color":"#786987"},
+  {"id":21,"slug":"travel-adventure","name":"Travel & Adventure","kind":"real_world","parent_id":null,"description":"Journeys through unfamiliar places, landscapes, and ways of seeing the world.","icon":"book","color":"#708c82"}
+]

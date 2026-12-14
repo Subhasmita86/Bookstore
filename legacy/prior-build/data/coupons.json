@@ -1,0 +1,8 @@
+[
+  {"code":"BOOK10","type":"percent","value":10,"min_order":0,"description":"10% off the demo order."},
+  {"code":"WELCOME50","type":"flat","value":50,"min_order":399,"description":"₹50 off orders of ₹399 or more."},
+  {"code":"READMORE5","type":"percent","value":5,"min_order":199,"description":"5% off eligible orders."},
+  {"code":"PAPERBACK","type":"flat","value":30,"min_order":299,"description":"₹30 off eligible orders."},
+  {"code":"WEEKEND8","type":"percent","value":8,"min_order":499,"description":"8% off larger orders."},
+  {"code":"FIRSTREAD","type":"flat","value":25,"min_order":250,"description":"₹25 off eligible orders."}
+]
